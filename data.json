@@ -6,14 +6,6 @@
 },
 "events": [
 {
-"cal": "gigs",
-"title": "Solterra w Yamaoka and Co",
-"start": "2026-11-28T18:00",
-"end": "2026-11-28T21:00",
-"allDay": false,
-"location": ""
-},
-{
 "cal": "personal",
 "title": "FUMCCV",
 "start": "2026-11-29T09:30",
@@ -180,22 +172,19 @@
 "end": "2026-12-13T12:00",
 "allDay": false,
 "location": ""
+},
+{
+"cal": "personal",
+"title": "david norgren's Zoom Meeting",
+"start": "2026-12-14T17:00",
+"end": "2026-12-14T17:45",
+"allDay": false,
+"location": "https://us05web.zoom.us/j/88402164924?pwd=1jXkGdgBCbKFxToPbkK0uIhNKZjzJa.1"
 }
 ],
 "rjSessions": [],
 "crossing": null,
 "autocross": [
-{
-"name": "Autox Nov 28/29, 2026  AZPCA ",
-"club": "PCA - Arizona",
-"start": "2026-11-28",
-"end": "2026-11-29",
-"track": "Phoenix Raceway ",
-"city": "Avondale",
-"region": "Arizona",
-"miles": 285,
-"url": "https://www.motorsportreg.com/events/autox-nov-28-29-2026-azpca-phoenix-raceway-pca-arizona-571222"
-},
 {
 "name": "Fall 2026 Event 4 PASR",
 "club": "SCCA - Phoenix AZ Solo Region",
@@ -384,6 +373,6 @@
 "url": "https://www.motorsportreg.com/events/fall-2027-event-4-pasr-phoenix-raceway-scca-az-solo-908560"
 }
 ],
-"autocrossChecked": "2026-11-29",
+"autocrossChecked": "2026-11-30",
 "errors": {}
 }
