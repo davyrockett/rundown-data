@@ -6,38 +6,6 @@
 },
 "events": [
 {
-"cal": "personal",
-"title": "FUMCCV",
-"start": "2026-11-29T09:30",
-"end": "2026-11-29T12:00",
-"allDay": false,
-"location": ""
-},
-{
-"cal": "personal",
-"title": "Guitar lesson with Trinity",
-"start": "2026-11-29T12:00",
-"end": "2026-11-29T12:30",
-"allDay": false,
-"location": "First United Methodist Church, Chula Vista"
-},
-{
-"cal": "personal",
-"title": "Sweater Weather — SDZ Safari Park",
-"start": "2026-11-29T15:15",
-"end": "2026-11-29T19:30",
-"allDay": false,
-"location": "San Diego Zoo Safari Park, 15500 San Pasqual Valley Rd, Escondido, CA 92027"
-},
-{
-"cal": "gigs",
-"title": "Sweater Weather at Wild Holidays",
-"start": "2026-11-29T15:15",
-"end": "2026-11-29T19:30",
-"allDay": false,
-"location": "San Diego Zoo Safari Park, 15500 San Pasqual Valley Rd, Escondido, CA 92027"
-},
-{
 "cal": "us",
 "title": "Chamoy & Sawyer",
 "start": "2026-11-30",
@@ -180,6 +148,14 @@
 "end": "2026-12-14T17:45",
 "allDay": false,
 "location": "https://us05web.zoom.us/j/88402164924?pwd=1jXkGdgBCbKFxToPbkK0uIhNKZjzJa.1"
+},
+{
+"cal": "personal",
+"title": "Batch's Birthday",
+"start": "2026-12-15",
+"end": "2026-12-15",
+"allDay": true,
+"location": ""
 }
 ],
 "rjSessions": [],
@@ -263,6 +239,17 @@
 "url": "https://www.motorsportreg.com/events/lvrscca-autocross-round-11-2026-las-vegas-motor-speed-metro-lot-scca-573605"
 },
 {
+"name": "San Diego SCCA Autocross Number Renewal for 2027",
+"club": "SCCA - San Diego Region - Solo",
+"start": "2026-12-31",
+"end": "2026-12-31",
+"track": "San Diego Region",
+"city": "San Diego",
+"region": "CA ",
+"miles": 4,
+"url": "https://www.motorsportreg.com/events/san-diego-scca-autocross-number-renewal-for-2027-solo-394647"
+},
+{
 "name": "Spring 2027 Event 1 PASR",
 "club": "SCCA - Phoenix AZ Solo Region",
 "start": "2027-01-09",
@@ -272,6 +259,17 @@
 "region": "AZ",
 "miles": 285,
 "url": "https://www.motorsportreg.com/events/spring-2027-event-1-pasr-phoenix-raceway-scca-az-solo-295259"
+},
+{
+"name": "San Diego SCCA Autocross - Jan 9th and 10th",
+"club": "SCCA - San Diego Region - Solo",
+"start": "2027-01-09",
+"end": "2027-01-10",
+"track": "Lake  Elsinore Storm Stadium",
+"city": "Lake Elsinore",
+"region": "CA",
+"miles": 65,
+"url": "https://www.motorsportreg.com/events/san-diego-scca-autocross-dec-5th-6th-lake-elsinore-storm-stadium-solo-055656"
 },
 {
 "name": "Autox Jan 16/17, 2027  AZPCA ",
@@ -373,6 +371,6 @@
 "url": "https://www.motorsportreg.com/events/fall-2027-event-4-pasr-phoenix-raceway-scca-az-solo-908560"
 }
 ],
-"autocrossChecked": "2026-11-30",
+"autocrossChecked": "2026-12-01",
 "errors": {}
 }
