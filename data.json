@@ -54,6 +54,14 @@
 "location": ""
 },
 {
+"cal": "personal",
+"title": "Pick up keyboard from Devon",
+"start": "2026-12-05T14:00",
+"end": "2026-12-05T14:30",
+"allDay": false,
+"location": "4544 Winona Ave, San Diego, CA 92115"
+},
+{
 "cal": "gigs",
 "title": "Carlsbad Block Party",
 "start": "2026-12-05T16:00",
@@ -138,6 +146,14 @@
 "title": "Wegovy",
 "start": "2026-12-16T15:05",
 "end": "2026-12-16T19:05",
+"allDay": false,
+"location": ""
+},
+{
+"cal": "personal",
+"title": "Call mom",
+"start": "2026-12-17T17:00",
+"end": "2026-12-17T18:00",
 "allDay": false,
 "location": ""
 }
@@ -278,6 +294,17 @@
 "url": "https://www.motorsportreg.com/events/spring-2027-event-2-pasr-phoenix-raceway-scca-az-solo-512717"
 },
 {
+"name": "Autox Feb 13/14, 2027  AZPCA ",
+"club": "PCA - Arizona",
+"start": "2027-02-13",
+"end": "2027-02-14",
+"track": "Phoenix Raceway ",
+"city": "Avondale",
+"region": "Arizona",
+"miles": 285,
+"url": "https://www.motorsportreg.com/events/autox-feb-13-14-2027-azpca-phoenix-raceway-pca-arizona-059900"
+},
+{
 "name": "Spring 2027 Event 3 PASR",
 "club": "SCCA - Phoenix AZ Solo Region",
 "start": "2027-02-21",
@@ -355,6 +382,6 @@
 "url": "https://www.motorsportreg.com/events/fall-2027-event-4-pasr-phoenix-raceway-scca-az-solo-908560"
 }
 ],
-"autocrossChecked": "2026-12-02",
+"autocrossChecked": "2026-12-03",
 "errors": {}
 }
