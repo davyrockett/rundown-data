@@ -6,14 +6,6 @@
 },
 "events": [
 {
-"cal": "us",
-"title": "Date Night",
-"start": "2026-12-08T17:00",
-"end": "2026-12-08T21:00",
-"allDay": false,
-"location": ""
-},
-{
 "cal": "personal",
 "title": "Birds",
 "start": "2026-12-09T11:45",
@@ -172,6 +164,22 @@
 "end": "2026-12-23T19:30",
 "allDay": false,
 "location": "San Diego Zoo Safari Park, 15500 San Pasqual Valley Rd, Escondido, CA 92027"
+},
+{
+"cal": "personal",
+"title": "Call mom",
+"start": "2026-12-24T17:00",
+"end": "2026-12-24T18:00",
+"allDay": false,
+"location": ""
+},
+{
+"cal": "personal",
+"title": "Crossing Band: Christmas Eve service",
+"start": "2026-12-24T23:00",
+"end": "2026-12-25T00:00",
+"allDay": false,
+"location": "FUMC Chula Vista, Sanctuary"
 }
 ],
 "rjSessions": [],
@@ -343,6 +351,6 @@
 "url": "https://www.motorsportreg.com/events/fall-2027-event-4-pasr-phoenix-raceway-scca-az-solo-908560"
 }
 ],
-"autocrossChecked": "2026-12-09",
+"autocrossChecked": "2026-12-10",
 "errors": {}
 }
