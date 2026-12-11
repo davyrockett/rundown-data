@@ -7,38 +7,6 @@
 "events": [
 {
 "cal": "personal",
-"title": "Birds",
-"start": "2026-12-09T11:45",
-"end": "2026-12-09T12:45",
-"allDay": false,
-"location": ""
-},
-{
-"cal": "personal",
-"title": "Pharmacy",
-"start": "2026-12-09T13:00",
-"end": "2026-12-09T14:00",
-"allDay": false,
-"location": ""
-},
-{
-"cal": "personal",
-"title": "Wegovy",
-"start": "2026-12-09T15:05",
-"end": "2026-12-09T19:05",
-"allDay": false,
-"location": ""
-},
-{
-"cal": "personal",
-"title": "Load up and drive",
-"start": "2026-12-09T16:00",
-"end": "2026-12-09T17:00",
-"allDay": false,
-"location": ""
-},
-{
-"cal": "personal",
 "title": "Call mom",
 "start": "2026-12-10T17:00",
 "end": "2026-12-10T18:00",
@@ -351,6 +319,6 @@
 "url": "https://www.motorsportreg.com/events/fall-2027-event-4-pasr-phoenix-raceway-scca-az-solo-908560"
 }
 ],
-"autocrossChecked": "2026-12-10",
+"autocrossChecked": "2026-12-11",
 "errors": {}
 }
