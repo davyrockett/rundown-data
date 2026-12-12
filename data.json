@@ -7,14 +7,6 @@
 "events": [
 {
 "cal": "personal",
-"title": "Call mom",
-"start": "2026-12-10T17:00",
-"end": "2026-12-10T18:00",
-"allDay": false,
-"location": ""
-},
-{
-"cal": "personal",
 "title": "Crossing Band: both services (8 AM call)",
 "start": "2026-12-13T08:00",
 "end": "2026-12-13T12:00",
@@ -148,6 +140,22 @@
 "end": "2026-12-25T00:00",
 "allDay": false,
 "location": "FUMC Chula Vista, Sanctuary"
+},
+{
+"cal": "personal",
+"title": "Sweater Weather — SDZ Safari Park",
+"start": "2026-12-26T15:15",
+"end": "2026-12-26T19:30",
+"allDay": false,
+"location": "San Diego Zoo Safari Park, 15500 San Pasqual Valley Rd, Escondido, CA 92027"
+},
+{
+"cal": "gigs",
+"title": "Sweater Weather at Wild Holidays",
+"start": "2026-12-26T15:15",
+"end": "2026-12-26T19:30",
+"allDay": false,
+"location": "San Diego Zoo Safari Park, 15500 San Pasqual Valley Rd, Escondido, CA 92027"
 }
 ],
 "rjSessions": [],
@@ -319,6 +327,6 @@
 "url": "https://www.motorsportreg.com/events/fall-2027-event-4-pasr-phoenix-raceway-scca-az-solo-908560"
 }
 ],
-"autocrossChecked": "2026-12-11",
+"autocrossChecked": "2026-12-12",
 "errors": {}
 }
