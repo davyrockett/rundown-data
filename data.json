@@ -156,22 +156,19 @@
 "end": "2026-12-26T19:30",
 "allDay": false,
 "location": "San Diego Zoo Safari Park, 15500 San Pasqual Valley Rd, Escondido, CA 92027"
+},
+{
+"cal": "personal",
+"title": "FUMCCV",
+"start": "2026-12-27T09:30",
+"end": "2026-12-27T12:00",
+"allDay": false,
+"location": ""
 }
 ],
 "rjSessions": [],
 "crossing": null,
 "autocross": [
-{
-"name": "Cal Club Autocross Finale December 12th",
-"club": "SCCA - Cal Club Autocross",
-"start": "2026-12-12",
-"end": "2026-12-12",
-"track": "Storm Stadium - Lake Elsinore",
-"city": "Lake Elsinore",
-"region": "CA",
-"miles": 65,
-"url": "https://www.motorsportreg.com/events/cal-club-autocross-finale-december-12th-storm-stadium-lake-elsinore-scca-292305"
-},
 {
 "name": "LVRSCCA (Autocross) Round 11 - 2026",
 "club": "SCCA - Las Vegas Region",
@@ -327,6 +324,6 @@
 "url": "https://www.motorsportreg.com/events/fall-2027-event-4-pasr-phoenix-raceway-scca-az-solo-908560"
 }
 ],
-"autocrossChecked": "2026-12-12",
+"autocrossChecked": "2026-12-13",
 "errors": {}
 }
