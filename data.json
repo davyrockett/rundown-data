@@ -164,6 +164,30 @@
 "end": "2026-12-29T19:30",
 "allDay": false,
 "location": "San Diego Zoo Safari Park, 15500 San Pasqual Valley Rd, Escondido, CA 92027"
+},
+{
+"cal": "personal",
+"title": "Wegovy",
+"start": "2026-12-30T15:05",
+"end": "2026-12-30T19:05",
+"allDay": false,
+"location": ""
+},
+{
+"cal": "personal",
+"title": "Sweater Weather — SDZ Safari Park",
+"start": "2026-12-30T15:15",
+"end": "2026-12-30T19:30",
+"allDay": false,
+"location": "San Diego Zoo Safari Park, 15500 San Pasqual Valley Rd, Escondido, CA 92027"
+},
+{
+"cal": "gigs",
+"title": "Sweater Weather at Wild Holidays",
+"start": "2026-12-30T15:15",
+"end": "2026-12-30T19:30",
+"allDay": false,
+"location": "San Diego Zoo Safari Park, 15500 San Pasqual Valley Rd, Escondido, CA 92027"
 }
 ],
 "rjSessions": [],
@@ -324,6 +348,6 @@
 "url": "https://www.motorsportreg.com/events/fall-2027-event-4-pasr-phoenix-raceway-scca-az-solo-908560"
 }
 ],
-"autocrossChecked": "2026-12-15",
+"autocrossChecked": "2026-12-16",
 "errors": {}
 }
