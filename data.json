@@ -7,14 +7,6 @@
 "events": [
 {
 "cal": "personal",
-"title": "Batch's Birthday",
-"start": "2026-12-15",
-"end": "2026-12-15",
-"allDay": true,
-"location": ""
-},
-{
-"cal": "personal",
 "title": "Wegovy",
 "start": "2026-12-16T15:05",
 "end": "2026-12-16T19:05",
@@ -188,6 +180,22 @@
 "end": "2026-12-30T19:30",
 "allDay": false,
 "location": "San Diego Zoo Safari Park, 15500 San Pasqual Valley Rd, Escondido, CA 92027"
+},
+{
+"cal": "personal",
+"title": "Call mom",
+"start": "2026-12-31T17:00",
+"end": "2026-12-31T18:00",
+"allDay": false,
+"location": ""
+},
+{
+"cal": "gigs",
+"title": "Hennessey’s Carlsbad",
+"start": "2026-12-31T19:00",
+"end": "2026-12-31T23:55",
+"allDay": false,
+"location": ""
 }
 ],
 "rjSessions": [],
@@ -348,6 +356,6 @@
 "url": "https://www.motorsportreg.com/events/fall-2027-event-4-pasr-phoenix-raceway-scca-az-solo-908560"
 }
 ],
-"autocrossChecked": "2026-12-16",
+"autocrossChecked": "2026-12-17",
 "errors": {}
 }
