@@ -6,14 +6,6 @@
 },
 "events": [
 {
-"cal": "personal",
-"title": "Wegovy",
-"start": "2026-12-16T15:05",
-"end": "2026-12-16T19:05",
-"allDay": false,
-"location": ""
-},
-{
 "cal": "us",
 "title": "Couples Counseling",
 "start": "2026-12-17T13:00",
@@ -196,6 +188,14 @@
 "end": "2026-12-31T23:55",
 "allDay": false,
 "location": ""
+},
+{
+"cal": "personal",
+"title": "Sweater Weather — SDZ Safari Park",
+"start": "2027-01-01T15:15",
+"end": "2027-01-01T19:30",
+"allDay": false,
+"location": "San Diego Zoo Safari Park, 15500 San Pasqual Valley Rd, Escondido, CA 92027"
 }
 ],
 "rjSessions": [],
@@ -255,6 +255,17 @@
 "region": "Arizona",
 "miles": 285,
 "url": "https://www.motorsportreg.com/events/autox-jan-16-17-2027-azpca-phoenix-raceway-pca-arizona-613972"
+},
+{
+"name": "PCA-SDR Autocross January 17, 2027",
+"club": "PCA - San Diego Region",
+"start": "2027-01-17",
+"end": "2027-01-17",
+"track": "North Island Credit Union Amp",
+"city": "Chula Vista",
+"region": "CA",
+"miles": 13,
+"url": "https://www.motorsportreg.com/events/pca-sdr-autocross-january-17-2027-north-island-credit-union-amp-san-diego-055218"
 },
 {
 "name": "Spring 2027 Event 2 PASR",
@@ -356,6 +367,6 @@
 "url": "https://www.motorsportreg.com/events/fall-2027-event-4-pasr-phoenix-raceway-scca-az-solo-908560"
 }
 ],
-"autocrossChecked": "2026-12-17",
+"autocrossChecked": "2026-12-18",
 "errors": {}
 }
