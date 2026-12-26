@@ -7,22 +7,6 @@
 "events": [
 {
 "cal": "personal",
-"title": "Call mom",
-"start": "2026-12-24T17:00",
-"end": "2026-12-24T18:00",
-"allDay": false,
-"location": ""
-},
-{
-"cal": "personal",
-"title": "Crossing Band: Christmas Eve service",
-"start": "2026-12-24T23:00",
-"end": "2026-12-25T00:00",
-"allDay": false,
-"location": "FUMC Chula Vista, Sanctuary"
-},
-{
-"cal": "personal",
 "title": "Sweater Weather — SDZ Safari Park",
 "start": "2026-12-26T15:15",
 "end": "2026-12-26T19:30",
@@ -362,6 +346,6 @@
 "url": "https://www.motorsportreg.com/events/fall-2027-event-4-pasr-phoenix-raceway-scca-az-solo-908560"
 }
 ],
-"autocrossChecked": "2026-12-25",
+"autocrossChecked": "2026-12-26",
 "errors": {}
 }
