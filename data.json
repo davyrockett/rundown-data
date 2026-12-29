@@ -7,22 +7,6 @@
 "events": [
 {
 "cal": "personal",
-"title": "FUMCCV",
-"start": "2026-12-27T09:30",
-"end": "2026-12-27T12:00",
-"allDay": false,
-"location": ""
-},
-{
-"cal": "personal",
-"title": "Call Drew",
-"start": "2026-12-27T12:45",
-"end": "2026-12-27T16:45",
-"allDay": false,
-"location": ""
-},
-{
-"cal": "personal",
 "title": "Sweater Weather — SDZ Safari Park",
 "start": "2026-12-29T15:15",
 "end": "2026-12-29T19:30",
@@ -228,6 +212,17 @@
 "url": "https://www.motorsportreg.com/events/pca-sdr-autocross-january-17-2027-north-island-credit-union-amp-san-diego-055218"
 },
 {
+"name": "Cal Club Autocross January 24th",
+"club": "SCCA - Cal Club Autocross",
+"start": "2027-01-24",
+"end": "2027-01-24",
+"track": "Storm Stadium - Lake Elsinore",
+"city": "Lake Elsinore",
+"region": "CA",
+"miles": 65,
+"url": "https://www.motorsportreg.com/events/cal-club-autocross-january-24th-storm-stadium-lake-elsinore-scca-387658"
+},
+{
 "name": "Spring 2027 Event 2 PASR",
 "club": "SCCA - Phoenix AZ Solo Region",
 "start": "2027-01-24",
@@ -338,6 +333,6 @@
 "url": "https://www.motorsportreg.com/events/fall-2027-event-4-pasr-phoenix-raceway-scca-az-solo-908560"
 }
 ],
-"autocrossChecked": "2026-12-28",
+"autocrossChecked": "2026-12-29",
 "errors": {}
 }
