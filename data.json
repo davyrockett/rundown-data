@@ -140,6 +140,14 @@
 "end": "2027-01-10T12:00",
 "allDay": false,
 "location": ""
+},
+{
+"cal": "personal",
+"title": "Wegovy",
+"start": "2027-01-13T15:05",
+"end": "2027-01-13T19:05",
+"allDay": false,
+"location": ""
 }
 ],
 "rjSessions": [],
@@ -333,6 +341,6 @@
 "url": "https://www.motorsportreg.com/events/fall-2027-event-4-pasr-phoenix-raceway-scca-az-solo-908560"
 }
 ],
-"autocrossChecked": "2026-12-29",
+"autocrossChecked": "2026-12-30",
 "errors": {}
 }
