@@ -7,30 +7,6 @@
 "events": [
 {
 "cal": "personal",
-"title": "Wegovy",
-"start": "2026-12-30T15:05",
-"end": "2026-12-30T19:05",
-"allDay": false,
-"location": ""
-},
-{
-"cal": "personal",
-"title": "Sweater Weather — SDZ Safari Park",
-"start": "2026-12-30T15:15",
-"end": "2026-12-30T19:30",
-"allDay": false,
-"location": "San Diego Zoo Safari Park, 15500 San Pasqual Valley Rd, Escondido, CA 92027"
-},
-{
-"cal": "gigs",
-"title": "Sweater Weather at Wild Holidays",
-"start": "2026-12-30T16:00",
-"end": "2026-12-30T19:30",
-"allDay": false,
-"location": "San Diego Zoo Safari Park, 15500 San Pasqual Valley Rd, Escondido, CA 92027"
-},
-{
-"cal": "personal",
 "title": "Call mom",
 "start": "2026-12-31T17:00",
 "end": "2026-12-31T18:00",
@@ -145,17 +121,6 @@
 "rjSessions": [],
 "crossing": null,
 "autocross": [
-{
-"name": "San Diego SCCA Autocross Number Renewal for 2027",
-"club": "SCCA - San Diego Region - Solo",
-"start": "2026-12-31",
-"end": "2026-12-31",
-"track": "San Diego Region",
-"city": "San Diego",
-"region": "CA ",
-"miles": 4,
-"url": "https://www.motorsportreg.com/events/san-diego-scca-autocross-number-renewal-for-2027-solo-394647"
-},
 {
 "name": "Spring 2027 Event 1 PASR",
 "club": "SCCA - Phoenix AZ Solo Region",
@@ -333,6 +298,6 @@
 "url": "https://www.motorsportreg.com/events/fall-2027-event-4-pasr-phoenix-raceway-scca-az-solo-908560"
 }
 ],
-"autocrossChecked": "2026-12-31",
+"autocrossChecked": "2027-01-01",
 "errors": {}
 }
